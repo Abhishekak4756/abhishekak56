@@ -1,0 +1,479 @@
+.hero-section {
+    animation: hero-sequence 4.84s steps(1) infinite;
+    background-size: cover;
+    background-position: center;
+}
+
+@keyframes hero-sequence {
+    0.00% {
+        background-image: url(../images/hero_animations/frame_000_delay-0.042s.png);
+    }
+
+    0.85% {
+        background-image: url(../images/hero_animations/frame_001_delay-0.041s.png);
+    }
+
+    1.69% {
+        background-image: url(../images/hero_animations/frame_002_delay-0.042s.png);
+    }
+
+    2.54% {
+        background-image: url(../images/hero_animations/frame_003_delay-0.042s.png);
+    }
+
+    3.39% {
+        background-image: url(../images/hero_animations/frame_004_delay-0.041s.png);
+    }
+
+    4.24% {
+        background-image: url(../images/hero_animations/frame_005_delay-0.042s.png);
+    }
+
+    5.08% {
+        background-image: url(../images/hero_animations/frame_006_delay-0.042s.png);
+    }
+
+    5.93% {
+        background-image: url(../images/hero_animations/frame_007_delay-0.041s.png);
+    }
+
+    6.78% {
+        background-image: url(../images/hero_animations/frame_008_delay-0.042s.png);
+    }
+
+    7.63% {
+        background-image: url(../images/hero_animations/frame_009_delay-0.042s.png);
+    }
+
+    8.47% {
+        background-image: url(../images/hero_animations/frame_010_delay-0.041s.png);
+    }
+
+    9.32% {
+        background-image: url(../images/hero_animations/frame_011_delay-0.042s.png);
+    }
+
+    10.17% {
+        background-image: url(../images/hero_animations/frame_012_delay-0.042s.png);
+    }
+
+    11.02% {
+        background-image: url(../images/hero_animations/frame_013_delay-0.041s.png);
+    }
+
+    11.86% {
+        background-image: url(../images/hero_animations/frame_014_delay-0.042s.png);
+    }
+
+    12.71% {
+        background-image: url(../images/hero_animations/frame_015_delay-0.042s.png);
+    }
+
+    13.56% {
+        background-image: url(../images/hero_animations/frame_016_delay-0.041s.png);
+    }
+
+    14.41% {
+        background-image: url(../images/hero_animations/frame_017_delay-0.042s.png);
+    }
+
+    15.25% {
+        background-image: url(../images/hero_animations/frame_018_delay-0.042s.png);
+    }
+
+    16.10% {
+        background-image: url(../images/hero_animations/frame_019_delay-0.041s.png);
+    }
+
+    16.95% {
+        background-image: url(../images/hero_animations/frame_020_delay-0.042s.png);
+    }
+
+    17.80% {
+        background-image: url(../images/hero_animations/frame_021_delay-0.042s.png);
+    }
+
+    18.64% {
+        background-image: url(../images/hero_animations/frame_022_delay-0.041s.png);
+    }
+
+    19.49% {
+        background-image: url(../images/hero_animations/frame_023_delay-0.042s.png);
+    }
+
+    20.34% {
+        background-image: url(../images/hero_animations/frame_024_delay-0.042s.png);
+    }
+
+    21.19% {
+        background-image: url(../images/hero_animations/frame_025_delay-0.041s.png);
+    }
+
+    22.03% {
+        background-image: url(../images/hero_animations/frame_026_delay-0.042s.png);
+    }
+
+    22.88% {
+        background-image: url(../images/hero_animations/frame_027_delay-0.042s.png);
+    }
+
+    23.73% {
+        background-image: url(../images/hero_animations/frame_028_delay-0.041s.png);
+    }
+
+    24.58% {
+        background-image: url(../images/hero_animations/frame_029_delay-0.042s.png);
+    }
+
+    25.42% {
+        background-image: url(../images/hero_animations/frame_030_delay-0.042s.png);
+    }
+
+    26.27% {
+        background-image: url(../images/hero_animations/frame_031_delay-0.041s.png);
+    }
+
+    27.12% {
+        background-image: url(../images/hero_animations/frame_032_delay-0.042s.png);
+    }
+
+    27.97% {
+        background-image: url(../images/hero_animations/frame_033_delay-0.042s.png);
+    }
+
+    28.81% {
+        background-image: url(../images/hero_animations/frame_034_delay-0.041s.png);
+    }
+
+    29.66% {
+        background-image: url(../images/hero_animations/frame_035_delay-0.042s.png);
+    }
+
+    30.51% {
+        background-image: url(../images/hero_animations/frame_036_delay-0.042s.png);
+    }
+
+    31.36% {
+        background-image: url(../images/hero_animations/frame_037_delay-0.041s.png);
+    }
+
+    32.20% {
+        background-image: url(../images/hero_animations/frame_038_delay-0.042s.png);
+    }
+
+    33.05% {
+        background-image: url(../images/hero_animations/frame_039_delay-0.042s.png);
+    }
+
+    33.90% {
+        background-image: url(../images/hero_animations/frame_040_delay-0.041s.png);
+    }
+
+    34.75% {
+        background-image: url(../images/hero_animations/frame_041_delay-0.042s.png);
+    }
+
+    35.59% {
+        background-image: url(../images/hero_animations/frame_042_delay-0.042s.png);
+    }
+
+    36.44% {
+        background-image: url(../images/hero_animations/frame_043_delay-0.041s.png);
+    }
+
+    37.29% {
+        background-image: url(../images/hero_animations/frame_044_delay-0.042s.png);
+    }
+
+    38.14% {
+        background-image: url(../images/hero_animations/frame_045_delay-0.042s.png);
+    }
+
+    38.98% {
+        background-image: url(../images/hero_animations/frame_046_delay-0.041s.png);
+    }
+
+    39.83% {
+        background-image: url(../images/hero_animations/frame_047_delay-0.042s.png);
+    }
+
+    40.68% {
+        background-image: url(../images/hero_animations/frame_048_delay-0.042s.png);
+    }
+
+    41.53% {
+        background-image: url(../images/hero_animations/frame_049_delay-0.041s.png);
+    }
+
+    42.37% {
+        background-image: url(../images/hero_animations/frame_050_delay-0.042s.png);
+    }
+
+    43.22% {
+        background-image: url(../images/hero_animations/frame_051_delay-0.042s.png);
+    }
+
+    44.07% {
+        background-image: url(../images/hero_animations/frame_052_delay-0.041s.png);
+    }
+
+    44.92% {
+        background-image: url(../images/hero_animations/frame_053_delay-0.042s.png);
+    }
+
+    45.76% {
+        background-image: url(../images/hero_animations/frame_054_delay-0.042s.png);
+    }
+
+    46.61% {
+        background-image: url(../images/hero_animations/frame_055_delay-0.041s.png);
+    }
+
+    47.46% {
+        background-image: url(../images/hero_animations/frame_056_delay-0.042s.png);
+    }
+
+    48.31% {
+        background-image: url(../images/hero_animations/frame_057_delay-0.042s.png);
+    }
+
+    49.15% {
+        background-image: url(../images/hero_animations/frame_058_delay-0.041s.png);
+    }
+
+    50.00% {
+        background-image: url(../images/hero_animations/frame_059_delay-0.042s.png);
+    }
+
+    50.85% {
+        background-image: url(../images/hero_animations/frame_060_delay-0.042s.png);
+    }
+
+    51.69% {
+        background-image: url(../images/hero_animations/frame_061_delay-0.041s.png);
+    }
+
+    52.54% {
+        background-image: url(../images/hero_animations/frame_062_delay-0.042s.png);
+    }
+
+    53.39% {
+        background-image: url(../images/hero_animations/frame_063_delay-0.042s.png);
+    }
+
+    54.24% {
+        background-image: url(../images/hero_animations/frame_064_delay-0.041s.png);
+    }
+
+    55.08% {
+        background-image: url(../images/hero_animations/frame_065_delay-0.042s.png);
+    }
+
+    55.93% {
+        background-image: url(../images/hero_animations/frame_066_delay-0.042s.png);
+    }
+
+    56.78% {
+        background-image: url(../images/hero_animations/frame_067_delay-0.041s.png);
+    }
+
+    57.63% {
+        background-image: url(../images/hero_animations/frame_068_delay-0.042s.png);
+    }
+
+    58.47% {
+        background-image: url(../images/hero_animations/frame_069_delay-0.042s.png);
+    }
+
+    59.32% {
+        background-image: url(../images/hero_animations/frame_070_delay-0.041s.png);
+    }
+
+    60.17% {
+        background-image: url(../images/hero_animations/frame_071_delay-0.042s.png);
+    }
+
+    61.02% {
+        background-image: url(../images/hero_animations/frame_072_delay-0.042s.png);
+    }
+
+    61.86% {
+        background-image: url(../images/hero_animations/frame_073_delay-0.041s.png);
+    }
+
+    62.71% {
+        background-image: url(../images/hero_animations/frame_074_delay-0.042s.png);
+    }
+
+    63.56% {
+        background-image: url(../images/hero_animations/frame_075_delay-0.042s.png);
+    }
+
+    64.41% {
+        background-image: url(../images/hero_animations/frame_076_delay-0.041s.png);
+    }
+
+    65.25% {
+        background-image: url(../images/hero_animations/frame_077_delay-0.042s.png);
+    }
+
+    66.10% {
+        background-image: url(../images/hero_animations/frame_078_delay-0.042s.png);
+    }
+
+    66.95% {
+        background-image: url(../images/hero_animations/frame_079_delay-0.041s.png);
+    }
+
+    67.80% {
+        background-image: url(../images/hero_animations/frame_080_delay-0.042s.png);
+    }
+
+    68.64% {
+        background-image: url(../images/hero_animations/frame_081_delay-0.042s.png);
+    }
+
+    69.49% {
+        background-image: url(../images/hero_animations/frame_082_delay-0.041s.png);
+    }
+
+    70.34% {
+        background-image: url(../images/hero_animations/frame_083_delay-0.042s.png);
+    }
+
+    71.19% {
+        background-image: url(../images/hero_animations/frame_084_delay-0.042s.png);
+    }
+
+    72.03% {
+        background-image: url(../images/hero_animations/frame_085_delay-0.041s.png);
+    }
+
+    72.88% {
+        background-image: url(../images/hero_animations/frame_086_delay-0.042s.png);
+    }
+
+    73.73% {
+        background-image: url(../images/hero_animations/frame_087_delay-0.042s.png);
+    }
+
+    74.58% {
+        background-image: url(../images/hero_animations/frame_088_delay-0.041s.png);
+    }
+
+    75.42% {
+        background-image: url(../images/hero_animations/frame_089_delay-0.042s.png);
+    }
+
+    76.27% {
+        background-image: url(../images/hero_animations/frame_090_delay-0.042s.png);
+    }
+
+    77.12% {
+        background-image: url(../images/hero_animations/frame_091_delay-0.041s.png);
+    }
+
+    77.97% {
+        background-image: url(../images/hero_animations/frame_092_delay-0.042s.png);
+    }
+
+    78.81% {
+        background-image: url(../images/hero_animations/frame_093_delay-0.042s.png);
+    }
+
+    79.66% {
+        background-image: url(../images/hero_animations/frame_094_delay-0.041s.png);
+    }
+
+    80.51% {
+        background-image: url(../images/hero_animations/frame_095_delay-0.042s.png);
+    }
+
+    81.36% {
+        background-image: url(../images/hero_animations/frame_096_delay-0.042s.png);
+    }
+
+    82.20% {
+        background-image: url(../images/hero_animations/frame_097_delay-0.041s.png);
+    }
+
+    83.05% {
+        background-image: url(../images/hero_animations/frame_098_delay-0.042s.png);
+    }
+
+    83.90% {
+        background-image: url(../images/hero_animations/frame_099_delay-0.042s.png);
+    }
+
+    84.75% {
+        background-image: url(../images/hero_animations/frame_100_delay-0.041s.png);
+    }
+
+    85.59% {
+        background-image: url(../images/hero_animations/frame_101_delay-0.042s.png);
+    }
+
+    86.44% {
+        background-image: url(../images/hero_animations/frame_102_delay-0.042s.png);
+    }
+
+    87.29% {
+        background-image: url(../images/hero_animations/frame_103_delay-0.041s.png);
+    }
+
+    88.14% {
+        background-image: url(../images/hero_animations/frame_104_delay-0.042s.png);
+    }
+
+    88.98% {
+        background-image: url(../images/hero_animations/frame_105_delay-0.042s.png);
+    }
+
+    89.83% {
+        background-image: url(../images/hero_animations/frame_106_delay-0.041s.png);
+    }
+
+    90.68% {
+        background-image: url(../images/hero_animations/frame_107_delay-0.042s.png);
+    }
+
+    91.53% {
+        background-image: url(../images/hero_animations/frame_108_delay-0.042s.png);
+    }
+
+    92.37% {
+        background-image: url(../images/hero_animations/frame_109_delay-0.041s.png);
+    }
+
+    93.22% {
+        background-image: url(../images/hero_animations/frame_110_delay-0.042s.png);
+    }
+
+    94.07% {
+        background-image: url(../images/hero_animations/frame_111_delay-0.042s.png);
+    }
+
+    94.92% {
+        background-image: url(../images/hero_animations/frame_112_delay-0.041s.png);
+    }
+
+    95.76% {
+        background-image: url(../images/hero_animations/frame_113_delay-0.042s.png);
+    }
+
+    96.61% {
+        background-image: url(../images/hero_animations/frame_114_delay-0.042s.png);
+    }
+
+    97.46% {
+        background-image: url(../images/hero_animations/frame_115_delay-0.041s.png);
+    }
+
+    98.31% {
+        background-image: url(../images/hero_animations/frame_116_delay-0.042s.png);
+    }
+
+    99.15% {
+        background-image: url(../images/hero_animations/frame_117_delay-0.042s.png);
+    }
+}

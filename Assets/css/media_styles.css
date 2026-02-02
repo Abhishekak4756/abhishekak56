@@ -1,0 +1,11 @@
+.media-website-section .marquee-text {
+    color: hwb(6 2% 40%);
+    opacity: 1;
+    filter: blur(2px) contrast(1.2);
+    text-shadow: 0 0 30px rgba(255, 0, 0, 0.4);
+    font-weight: bold;
+}
+
+.media-website-section .marquee-container {
+    opacity: 1;
+}

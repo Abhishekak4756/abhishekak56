@@ -1,0 +1,800 @@
+.media-website-section {
+    animation: media-sequence 11.09s steps(1) infinite;
+    background-size: cover;
+    background-position: center;
+}
+
+@keyframes media-sequence {
+    0.00% {
+        background-image: url('../images/media_website/frames/frame_000_delay-0.042s.png');
+    }
+    0.38% {
+        background-image: url('../images/media_website/frames/frame_001_delay-0.041s.png');
+    }
+    0.76% {
+        background-image: url('../images/media_website/frames/frame_002_delay-0.042s.png');
+    }
+    1.14% {
+        background-image: url('../images/media_website/frames/frame_003_delay-0.042s.png');
+    }
+    1.52% {
+        background-image: url('../images/media_website/frames/frame_004_delay-0.041s.png');
+    }
+    1.89% {
+        background-image: url('../images/media_website/frames/frame_005_delay-0.042s.png');
+    }
+    2.27% {
+        background-image: url('../images/media_website/frames/frame_006_delay-0.042s.png');
+    }
+    2.65% {
+        background-image: url('../images/media_website/frames/frame_007_delay-0.041s.png');
+    }
+    3.03% {
+        background-image: url('../images/media_website/frames/frame_008_delay-0.042s.png');
+    }
+    3.41% {
+        background-image: url('../images/media_website/frames/frame_009_delay-0.042s.png');
+    }
+    3.79% {
+        background-image: url('../images/media_website/frames/frame_010_delay-0.041s.png');
+    }
+    4.17% {
+        background-image: url('../images/media_website/frames/frame_011_delay-0.042s.png');
+    }
+    4.55% {
+        background-image: url('../images/media_website/frames/frame_012_delay-0.042s.png');
+    }
+    4.92% {
+        background-image: url('../images/media_website/frames/frame_013_delay-0.041s.png');
+    }
+    5.30% {
+        background-image: url('../images/media_website/frames/frame_014_delay-0.042s.png');
+    }
+    5.68% {
+        background-image: url('../images/media_website/frames/frame_015_delay-0.042s.png');
+    }
+    6.06% {
+        background-image: url('../images/media_website/frames/frame_016_delay-0.041s.png');
+    }
+    6.44% {
+        background-image: url('../images/media_website/frames/frame_017_delay-0.042s.png');
+    }
+    6.82% {
+        background-image: url('../images/media_website/frames/frame_018_delay-0.042s.png');
+    }
+    7.20% {
+        background-image: url('../images/media_website/frames/frame_019_delay-0.041s.png');
+    }
+    7.58% {
+        background-image: url('../images/media_website/frames/frame_020_delay-0.042s.png');
+    }
+    7.95% {
+        background-image: url('../images/media_website/frames/frame_021_delay-0.042s.png');
+    }
+    8.33% {
+        background-image: url('../images/media_website/frames/frame_022_delay-0.041s.png');
+    }
+    8.71% {
+        background-image: url('../images/media_website/frames/frame_023_delay-0.042s.png');
+    }
+    9.09% {
+        background-image: url('../images/media_website/frames/frame_024_delay-0.042s.png');
+    }
+    9.47% {
+        background-image: url('../images/media_website/frames/frame_025_delay-0.041s.png');
+    }
+    9.85% {
+        background-image: url('../images/media_website/frames/frame_026_delay-0.042s.png');
+    }
+    10.23% {
+        background-image: url('../images/media_website/frames/frame_027_delay-0.042s.png');
+    }
+    10.61% {
+        background-image: url('../images/media_website/frames/frame_028_delay-0.041s.png');
+    }
+    10.98% {
+        background-image: url('../images/media_website/frames/frame_029_delay-0.042s.png');
+    }
+    11.36% {
+        background-image: url('../images/media_website/frames/frame_030_delay-0.042s.png');
+    }
+    11.74% {
+        background-image: url('../images/media_website/frames/frame_031_delay-0.041s.png');
+    }
+    12.12% {
+        background-image: url('../images/media_website/frames/frame_032_delay-0.042s.png');
+    }
+    12.50% {
+        background-image: url('../images/media_website/frames/frame_033_delay-0.042s.png');
+    }
+    12.88% {
+        background-image: url('../images/media_website/frames/frame_034_delay-0.041s.png');
+    }
+    13.26% {
+        background-image: url('../images/media_website/frames/frame_035_delay-0.042s.png');
+    }
+    13.64% {
+        background-image: url('../images/media_website/frames/frame_036_delay-0.042s.png');
+    }
+    14.02% {
+        background-image: url('../images/media_website/frames/frame_037_delay-0.041s.png');
+    }
+    14.39% {
+        background-image: url('../images/media_website/frames/frame_038_delay-0.042s.png');
+    }
+    14.77% {
+        background-image: url('../images/media_website/frames/frame_039_delay-0.042s.png');
+    }
+    15.15% {
+        background-image: url('../images/media_website/frames/frame_040_delay-0.041s.png');
+    }
+    15.53% {
+        background-image: url('../images/media_website/frames/frame_041_delay-0.042s.png');
+    }
+    15.91% {
+        background-image: url('../images/media_website/frames/frame_042_delay-0.042s.png');
+    }
+    16.29% {
+        background-image: url('../images/media_website/frames/frame_043_delay-0.041s.png');
+    }
+    16.67% {
+        background-image: url('../images/media_website/frames/frame_044_delay-0.042s.png');
+    }
+    17.05% {
+        background-image: url('../images/media_website/frames/frame_045_delay-0.042s.png');
+    }
+    17.42% {
+        background-image: url('../images/media_website/frames/frame_046_delay-0.041s.png');
+    }
+    17.80% {
+        background-image: url('../images/media_website/frames/frame_047_delay-0.042s.png');
+    }
+    18.18% {
+        background-image: url('../images/media_website/frames/frame_048_delay-0.042s.png');
+    }
+    18.56% {
+        background-image: url('../images/media_website/frames/frame_049_delay-0.041s.png');
+    }
+    18.94% {
+        background-image: url('../images/media_website/frames/frame_050_delay-0.042s.png');
+    }
+    19.32% {
+        background-image: url('../images/media_website/frames/frame_051_delay-0.042s.png');
+    }
+    19.70% {
+        background-image: url('../images/media_website/frames/frame_052_delay-0.041s.png');
+    }
+    20.08% {
+        background-image: url('../images/media_website/frames/frame_053_delay-0.042s.png');
+    }
+    20.45% {
+        background-image: url('../images/media_website/frames/frame_054_delay-0.042s.png');
+    }
+    20.83% {
+        background-image: url('../images/media_website/frames/frame_055_delay-0.041s.png');
+    }
+    21.21% {
+        background-image: url('../images/media_website/frames/frame_056_delay-0.042s.png');
+    }
+    21.59% {
+        background-image: url('../images/media_website/frames/frame_057_delay-0.042s.png');
+    }
+    21.97% {
+        background-image: url('../images/media_website/frames/frame_058_delay-0.041s.png');
+    }
+    22.35% {
+        background-image: url('../images/media_website/frames/frame_059_delay-0.042s.png');
+    }
+    22.73% {
+        background-image: url('../images/media_website/frames/frame_060_delay-0.042s.png');
+    }
+    23.11% {
+        background-image: url('../images/media_website/frames/frame_061_delay-0.041s.png');
+    }
+    23.48% {
+        background-image: url('../images/media_website/frames/frame_062_delay-0.042s.png');
+    }
+    23.86% {
+        background-image: url('../images/media_website/frames/frame_063_delay-0.042s.png');
+    }
+    24.24% {
+        background-image: url('../images/media_website/frames/frame_064_delay-0.041s.png');
+    }
+    24.62% {
+        background-image: url('../images/media_website/frames/frame_065_delay-0.042s.png');
+    }
+    25.00% {
+        background-image: url('../images/media_website/frames/frame_066_delay-0.042s.png');
+    }
+    25.38% {
+        background-image: url('../images/media_website/frames/frame_067_delay-0.041s.png');
+    }
+    25.76% {
+        background-image: url('../images/media_website/frames/frame_068_delay-0.042s.png');
+    }
+    26.14% {
+        background-image: url('../images/media_website/frames/frame_069_delay-0.042s.png');
+    }
+    26.52% {
+        background-image: url('../images/media_website/frames/frame_070_delay-0.041s.png');
+    }
+    26.89% {
+        background-image: url('../images/media_website/frames/frame_071_delay-0.042s.png');
+    }
+    27.27% {
+        background-image: url('../images/media_website/frames/frame_072_delay-0.042s.png');
+    }
+    27.65% {
+        background-image: url('../images/media_website/frames/frame_073_delay-0.041s.png');
+    }
+    28.03% {
+        background-image: url('../images/media_website/frames/frame_074_delay-0.042s.png');
+    }
+    28.41% {
+        background-image: url('../images/media_website/frames/frame_075_delay-0.042s.png');
+    }
+    28.79% {
+        background-image: url('../images/media_website/frames/frame_076_delay-0.041s.png');
+    }
+    29.17% {
+        background-image: url('../images/media_website/frames/frame_077_delay-0.042s.png');
+    }
+    29.55% {
+        background-image: url('../images/media_website/frames/frame_078_delay-0.042s.png');
+    }
+    29.92% {
+        background-image: url('../images/media_website/frames/frame_079_delay-0.041s.png');
+    }
+    30.30% {
+        background-image: url('../images/media_website/frames/frame_080_delay-0.042s.png');
+    }
+    30.68% {
+        background-image: url('../images/media_website/frames/frame_081_delay-0.042s.png');
+    }
+    31.06% {
+        background-image: url('../images/media_website/frames/frame_082_delay-0.041s.png');
+    }
+    31.44% {
+        background-image: url('../images/media_website/frames/frame_083_delay-0.042s.png');
+    }
+    31.82% {
+        background-image: url('../images/media_website/frames/frame_084_delay-0.042s.png');
+    }
+    32.20% {
+        background-image: url('../images/media_website/frames/frame_085_delay-0.041s.png');
+    }
+    32.58% {
+        background-image: url('../images/media_website/frames/frame_086_delay-0.042s.png');
+    }
+    32.95% {
+        background-image: url('../images/media_website/frames/frame_087_delay-0.042s.png');
+    }
+    33.33% {
+        background-image: url('../images/media_website/frames/frame_088_delay-0.041s.png');
+    }
+    33.71% {
+        background-image: url('../images/media_website/frames/frame_089_delay-0.042s.png');
+    }
+    34.09% {
+        background-image: url('../images/media_website/frames/frame_090_delay-0.042s.png');
+    }
+    34.47% {
+        background-image: url('../images/media_website/frames/frame_091_delay-0.041s.png');
+    }
+    34.85% {
+        background-image: url('../images/media_website/frames/frame_092_delay-0.042s.png');
+    }
+    35.23% {
+        background-image: url('../images/media_website/frames/frame_093_delay-0.042s.png');
+    }
+    35.61% {
+        background-image: url('../images/media_website/frames/frame_094_delay-0.041s.png');
+    }
+    35.98% {
+        background-image: url('../images/media_website/frames/frame_095_delay-0.042s.png');
+    }
+    36.36% {
+        background-image: url('../images/media_website/frames/frame_096_delay-0.042s.png');
+    }
+    36.74% {
+        background-image: url('../images/media_website/frames/frame_097_delay-0.041s.png');
+    }
+    37.12% {
+        background-image: url('../images/media_website/frames/frame_098_delay-0.042s.png');
+    }
+    37.50% {
+        background-image: url('../images/media_website/frames/frame_099_delay-0.042s.png');
+    }
+    37.88% {
+        background-image: url('../images/media_website/frames/frame_100_delay-0.041s.png');
+    }
+    38.26% {
+        background-image: url('../images/media_website/frames/frame_101_delay-0.042s.png');
+    }
+    38.64% {
+        background-image: url('../images/media_website/frames/frame_102_delay-0.042s.png');
+    }
+    39.02% {
+        background-image: url('../images/media_website/frames/frame_103_delay-0.041s.png');
+    }
+    39.39% {
+        background-image: url('../images/media_website/frames/frame_104_delay-0.042s.png');
+    }
+    39.77% {
+        background-image: url('../images/media_website/frames/frame_105_delay-0.042s.png');
+    }
+    40.15% {
+        background-image: url('../images/media_website/frames/frame_106_delay-0.041s.png');
+    }
+    40.53% {
+        background-image: url('../images/media_website/frames/frame_107_delay-0.042s.png');
+    }
+    40.91% {
+        background-image: url('../images/media_website/frames/frame_108_delay-0.042s.png');
+    }
+    41.29% {
+        background-image: url('../images/media_website/frames/frame_109_delay-0.041s.png');
+    }
+    41.67% {
+        background-image: url('../images/media_website/frames/frame_110_delay-0.042s.png');
+    }
+    42.05% {
+        background-image: url('../images/media_website/frames/frame_111_delay-0.042s.png');
+    }
+    42.42% {
+        background-image: url('../images/media_website/frames/frame_112_delay-0.041s.png');
+    }
+    42.80% {
+        background-image: url('../images/media_website/frames/frame_113_delay-0.042s.png');
+    }
+    43.18% {
+        background-image: url('../images/media_website/frames/frame_114_delay-0.042s.png');
+    }
+    43.56% {
+        background-image: url('../images/media_website/frames/frame_115_delay-0.041s.png');
+    }
+    43.94% {
+        background-image: url('../images/media_website/frames/frame_116_delay-0.042s.png');
+    }
+    44.32% {
+        background-image: url('../images/media_website/frames/frame_117_delay-0.042s.png');
+    }
+    44.70% {
+        background-image: url('../images/media_website/frames/frame_118_delay-0.041s.png');
+    }
+    45.08% {
+        background-image: url('../images/media_website/frames/frame_119_delay-0.042s.png');
+    }
+    45.45% {
+        background-image: url('../images/media_website/frames/frame_120_delay-0.042s.png');
+    }
+    45.83% {
+        background-image: url('../images/media_website/frames/frame_121_delay-0.041s.png');
+    }
+    46.21% {
+        background-image: url('../images/media_website/frames/frame_122_delay-0.042s.png');
+    }
+    46.59% {
+        background-image: url('../images/media_website/frames/frame_123_delay-0.042s.png');
+    }
+    46.97% {
+        background-image: url('../images/media_website/frames/frame_124_delay-0.041s.png');
+    }
+    47.35% {
+        background-image: url('../images/media_website/frames/frame_125_delay-0.042s.png');
+    }
+    47.73% {
+        background-image: url('../images/media_website/frames/frame_126_delay-0.042s.png');
+    }
+    48.11% {
+        background-image: url('../images/media_website/frames/frame_127_delay-0.041s.png');
+    }
+    48.48% {
+        background-image: url('../images/media_website/frames/frame_128_delay-0.042s.png');
+    }
+    48.86% {
+        background-image: url('../images/media_website/frames/frame_129_delay-0.042s.png');
+    }
+    49.24% {
+        background-image: url('../images/media_website/frames/frame_130_delay-0.041s.png');
+    }
+    49.62% {
+        background-image: url('../images/media_website/frames/frame_131_delay-0.042s.png');
+    }
+    50.00% {
+        background-image: url('../images/media_website/frames/frame_132_delay-0.042s.png');
+    }
+    50.38% {
+        background-image: url('../images/media_website/frames/frame_133_delay-0.041s.png');
+    }
+    50.76% {
+        background-image: url('../images/media_website/frames/frame_134_delay-0.042s.png');
+    }
+    51.14% {
+        background-image: url('../images/media_website/frames/frame_135_delay-0.042s.png');
+    }
+    51.52% {
+        background-image: url('../images/media_website/frames/frame_136_delay-0.041s.png');
+    }
+    51.89% {
+        background-image: url('../images/media_website/frames/frame_137_delay-0.042s.png');
+    }
+    52.27% {
+        background-image: url('../images/media_website/frames/frame_138_delay-0.042s.png');
+    }
+    52.65% {
+        background-image: url('../images/media_website/frames/frame_139_delay-0.041s.png');
+    }
+    53.03% {
+        background-image: url('../images/media_website/frames/frame_140_delay-0.042s.png');
+    }
+    53.41% {
+        background-image: url('../images/media_website/frames/frame_141_delay-0.042s.png');
+    }
+    53.79% {
+        background-image: url('../images/media_website/frames/frame_142_delay-0.041s.png');
+    }
+    54.17% {
+        background-image: url('../images/media_website/frames/frame_143_delay-0.042s.png');
+    }
+    54.55% {
+        background-image: url('../images/media_website/frames/frame_144_delay-0.042s.png');
+    }
+    54.92% {
+        background-image: url('../images/media_website/frames/frame_145_delay-0.041s.png');
+    }
+    55.30% {
+        background-image: url('../images/media_website/frames/frame_146_delay-0.042s.png');
+    }
+    55.68% {
+        background-image: url('../images/media_website/frames/frame_147_delay-0.042s.png');
+    }
+    56.06% {
+        background-image: url('../images/media_website/frames/frame_148_delay-0.041s.png');
+    }
+    56.44% {
+        background-image: url('../images/media_website/frames/frame_149_delay-0.042s.png');
+    }
+    56.82% {
+        background-image: url('../images/media_website/frames/frame_150_delay-0.042s.png');
+    }
+    57.20% {
+        background-image: url('../images/media_website/frames/frame_151_delay-0.041s.png');
+    }
+    57.58% {
+        background-image: url('../images/media_website/frames/frame_152_delay-0.042s.png');
+    }
+    57.95% {
+        background-image: url('../images/media_website/frames/frame_153_delay-0.042s.png');
+    }
+    58.33% {
+        background-image: url('../images/media_website/frames/frame_154_delay-0.041s.png');
+    }
+    58.71% {
+        background-image: url('../images/media_website/frames/frame_155_delay-0.042s.png');
+    }
+    59.09% {
+        background-image: url('../images/media_website/frames/frame_156_delay-0.042s.png');
+    }
+    59.47% {
+        background-image: url('../images/media_website/frames/frame_157_delay-0.041s.png');
+    }
+    59.85% {
+        background-image: url('../images/media_website/frames/frame_158_delay-0.042s.png');
+    }
+    60.23% {
+        background-image: url('../images/media_website/frames/frame_159_delay-0.042s.png');
+    }
+    60.61% {
+        background-image: url('../images/media_website/frames/frame_160_delay-0.041s.png');
+    }
+    60.98% {
+        background-image: url('../images/media_website/frames/frame_161_delay-0.042s.png');
+    }
+    61.36% {
+        background-image: url('../images/media_website/frames/frame_162_delay-0.042s.png');
+    }
+    61.74% {
+        background-image: url('../images/media_website/frames/frame_163_delay-0.041s.png');
+    }
+    62.12% {
+        background-image: url('../images/media_website/frames/frame_164_delay-0.042s.png');
+    }
+    62.50% {
+        background-image: url('../images/media_website/frames/frame_165_delay-0.042s.png');
+    }
+    62.88% {
+        background-image: url('../images/media_website/frames/frame_166_delay-0.041s.png');
+    }
+    63.26% {
+        background-image: url('../images/media_website/frames/frame_167_delay-0.042s.png');
+    }
+    63.64% {
+        background-image: url('../images/media_website/frames/frame_168_delay-0.042s.png');
+    }
+    64.02% {
+        background-image: url('../images/media_website/frames/frame_169_delay-0.041s.png');
+    }
+    64.39% {
+        background-image: url('../images/media_website/frames/frame_170_delay-0.042s.png');
+    }
+    64.77% {
+        background-image: url('../images/media_website/frames/frame_171_delay-0.042s.png');
+    }
+    65.15% {
+        background-image: url('../images/media_website/frames/frame_172_delay-0.041s.png');
+    }
+    65.53% {
+        background-image: url('../images/media_website/frames/frame_173_delay-0.042s.png');
+    }
+    65.91% {
+        background-image: url('../images/media_website/frames/frame_174_delay-0.042s.png');
+    }
+    66.29% {
+        background-image: url('../images/media_website/frames/frame_175_delay-0.041s.png');
+    }
+    66.67% {
+        background-image: url('../images/media_website/frames/frame_176_delay-0.042s.png');
+    }
+    67.05% {
+        background-image: url('../images/media_website/frames/frame_177_delay-0.042s.png');
+    }
+    67.42% {
+        background-image: url('../images/media_website/frames/frame_178_delay-0.041s.png');
+    }
+    67.80% {
+        background-image: url('../images/media_website/frames/frame_179_delay-0.042s.png');
+    }
+    68.18% {
+        background-image: url('../images/media_website/frames/frame_180_delay-0.042s.png');
+    }
+    68.56% {
+        background-image: url('../images/media_website/frames/frame_181_delay-0.041s.png');
+    }
+    68.94% {
+        background-image: url('../images/media_website/frames/frame_182_delay-0.042s.png');
+    }
+    69.32% {
+        background-image: url('../images/media_website/frames/frame_183_delay-0.042s.png');
+    }
+    69.70% {
+        background-image: url('../images/media_website/frames/frame_184_delay-0.041s.png');
+    }
+    70.08% {
+        background-image: url('../images/media_website/frames/frame_185_delay-0.042s.png');
+    }
+    70.45% {
+        background-image: url('../images/media_website/frames/frame_186_delay-0.042s.png');
+    }
+    70.83% {
+        background-image: url('../images/media_website/frames/frame_187_delay-0.041s.png');
+    }
+    71.21% {
+        background-image: url('../images/media_website/frames/frame_188_delay-0.042s.png');
+    }
+    71.59% {
+        background-image: url('../images/media_website/frames/frame_189_delay-0.042s.png');
+    }
+    71.97% {
+        background-image: url('../images/media_website/frames/frame_190_delay-0.041s.png');
+    }
+    72.35% {
+        background-image: url('../images/media_website/frames/frame_191_delay-0.042s.png');
+    }
+    72.73% {
+        background-image: url('../images/media_website/frames/frame_192_delay-0.042s.png');
+    }
+    73.11% {
+        background-image: url('../images/media_website/frames/frame_193_delay-0.041s.png');
+    }
+    73.48% {
+        background-image: url('../images/media_website/frames/frame_194_delay-0.042s.png');
+    }
+    73.86% {
+        background-image: url('../images/media_website/frames/frame_195_delay-0.042s.png');
+    }
+    74.24% {
+        background-image: url('../images/media_website/frames/frame_196_delay-0.041s.png');
+    }
+    74.62% {
+        background-image: url('../images/media_website/frames/frame_197_delay-0.042s.png');
+    }
+    75.00% {
+        background-image: url('../images/media_website/frames/frame_198_delay-0.042s.png');
+    }
+    75.38% {
+        background-image: url('../images/media_website/frames/frame_199_delay-0.041s.png');
+    }
+    75.76% {
+        background-image: url('../images/media_website/frames/frame_200_delay-0.042s.png');
+    }
+    76.14% {
+        background-image: url('../images/media_website/frames/frame_201_delay-0.042s.png');
+    }
+    76.52% {
+        background-image: url('../images/media_website/frames/frame_202_delay-0.041s.png');
+    }
+    76.89% {
+        background-image: url('../images/media_website/frames/frame_203_delay-0.042s.png');
+    }
+    77.27% {
+        background-image: url('../images/media_website/frames/frame_204_delay-0.042s.png');
+    }
+    77.65% {
+        background-image: url('../images/media_website/frames/frame_205_delay-0.041s.png');
+    }
+    78.03% {
+        background-image: url('../images/media_website/frames/frame_206_delay-0.042s.png');
+    }
+    78.41% {
+        background-image: url('../images/media_website/frames/frame_207_delay-0.042s.png');
+    }
+    78.79% {
+        background-image: url('../images/media_website/frames/frame_208_delay-0.041s.png');
+    }
+    79.17% {
+        background-image: url('../images/media_website/frames/frame_209_delay-0.042s.png');
+    }
+    79.55% {
+        background-image: url('../images/media_website/frames/frame_210_delay-0.042s.png');
+    }
+    79.92% {
+        background-image: url('../images/media_website/frames/frame_211_delay-0.041s.png');
+    }
+    80.30% {
+        background-image: url('../images/media_website/frames/frame_212_delay-0.042s.png');
+    }
+    80.68% {
+        background-image: url('../images/media_website/frames/frame_213_delay-0.042s.png');
+    }
+    81.06% {
+        background-image: url('../images/media_website/frames/frame_214_delay-0.041s.png');
+    }
+    81.44% {
+        background-image: url('../images/media_website/frames/frame_215_delay-0.042s.png');
+    }
+    81.82% {
+        background-image: url('../images/media_website/frames/frame_216_delay-0.042s.png');
+    }
+    82.20% {
+        background-image: url('../images/media_website/frames/frame_217_delay-0.041s.png');
+    }
+    82.58% {
+        background-image: url('../images/media_website/frames/frame_218_delay-0.042s.png');
+    }
+    82.95% {
+        background-image: url('../images/media_website/frames/frame_219_delay-0.042s.png');
+    }
+    83.33% {
+        background-image: url('../images/media_website/frames/frame_220_delay-0.041s.png');
+    }
+    83.71% {
+        background-image: url('../images/media_website/frames/frame_221_delay-0.042s.png');
+    }
+    84.09% {
+        background-image: url('../images/media_website/frames/frame_222_delay-0.042s.png');
+    }
+    84.47% {
+        background-image: url('../images/media_website/frames/frame_223_delay-0.041s.png');
+    }
+    84.85% {
+        background-image: url('../images/media_website/frames/frame_224_delay-0.042s.png');
+    }
+    85.23% {
+        background-image: url('../images/media_website/frames/frame_225_delay-0.042s.png');
+    }
+    85.61% {
+        background-image: url('../images/media_website/frames/frame_226_delay-0.041s.png');
+    }
+    85.98% {
+        background-image: url('../images/media_website/frames/frame_227_delay-0.042s.png');
+    }
+    86.36% {
+        background-image: url('../images/media_website/frames/frame_228_delay-0.042s.png');
+    }
+    86.74% {
+        background-image: url('../images/media_website/frames/frame_229_delay-0.041s.png');
+    }
+    87.12% {
+        background-image: url('../images/media_website/frames/frame_230_delay-0.042s.png');
+    }
+    87.50% {
+        background-image: url('../images/media_website/frames/frame_231_delay-0.042s.png');
+    }
+    87.88% {
+        background-image: url('../images/media_website/frames/frame_232_delay-0.041s.png');
+    }
+    88.26% {
+        background-image: url('../images/media_website/frames/frame_233_delay-0.042s.png');
+    }
+    88.64% {
+        background-image: url('../images/media_website/frames/frame_234_delay-0.042s.png');
+    }
+    89.02% {
+        background-image: url('../images/media_website/frames/frame_235_delay-0.041s.png');
+    }
+    89.39% {
+        background-image: url('../images/media_website/frames/frame_236_delay-0.042s.png');
+    }
+    89.77% {
+        background-image: url('../images/media_website/frames/frame_237_delay-0.042s.png');
+    }
+    90.15% {
+        background-image: url('../images/media_website/frames/frame_238_delay-0.041s.png');
+    }
+    90.53% {
+        background-image: url('../images/media_website/frames/frame_239_delay-0.042s.png');
+    }
+    90.91% {
+        background-image: url('../images/media_website/frames/frame_240_delay-0.042s.png');
+    }
+    91.29% {
+        background-image: url('../images/media_website/frames/frame_241_delay-0.041s.png');
+    }
+    91.67% {
+        background-image: url('../images/media_website/frames/frame_242_delay-0.042s.png');
+    }
+    92.05% {
+        background-image: url('../images/media_website/frames/frame_243_delay-0.042s.png');
+    }
+    92.42% {
+        background-image: url('../images/media_website/frames/frame_244_delay-0.041s.png');
+    }
+    92.80% {
+        background-image: url('../images/media_website/frames/frame_245_delay-0.042s.png');
+    }
+    93.18% {
+        background-image: url('../images/media_website/frames/frame_246_delay-0.042s.png');
+    }
+    93.56% {
+        background-image: url('../images/media_website/frames/frame_247_delay-0.041s.png');
+    }
+    93.94% {
+        background-image: url('../images/media_website/frames/frame_248_delay-0.042s.png');
+    }
+    94.32% {
+        background-image: url('../images/media_website/frames/frame_249_delay-0.042s.png');
+    }
+    94.70% {
+        background-image: url('../images/media_website/frames/frame_250_delay-0.041s.png');
+    }
+    95.08% {
+        background-image: url('../images/media_website/frames/frame_251_delay-0.042s.png');
+    }
+    95.45% {
+        background-image: url('../images/media_website/frames/frame_252_delay-0.042s.png');
+    }
+    95.83% {
+        background-image: url('../images/media_website/frames/frame_253_delay-0.041s.png');
+    }
+    96.21% {
+        background-image: url('../images/media_website/frames/frame_254_delay-0.042s.png');
+    }
+    96.59% {
+        background-image: url('../images/media_website/frames/frame_255_delay-0.042s.png');
+    }
+    96.97% {
+        background-image: url('../images/media_website/frames/frame_256_delay-0.041s.png');
+    }
+    97.35% {
+        background-image: url('../images/media_website/frames/frame_257_delay-0.042s.png');
+    }
+    97.73% {
+        background-image: url('../images/media_website/frames/frame_258_delay-0.042s.png');
+    }
+    98.11% {
+        background-image: url('../images/media_website/frames/frame_259_delay-0.041s.png');
+    }
+    98.48% {
+        background-image: url('../images/media_website/frames/frame_260_delay-0.042s.png');
+    }
+    98.86% {
+        background-image: url('../images/media_website/frames/frame_261_delay-0.042s.png');
+    }
+    99.24% {
+        background-image: url('../images/media_website/frames/frame_262_delay-0.041s.png');
+    }
+    99.62% {
+        background-image: url('../images/media_website/frames/frame_263_delay-0.042s.png');
+    }
+}

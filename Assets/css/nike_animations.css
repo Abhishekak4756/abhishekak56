@@ -1,0 +1,638 @@
+.nike-replica-section {
+    animation: nike-sequence 6.93s steps(1) infinite;
+    background-size: cover;
+    background-position: center;
+}
+
+@keyframes nike-sequence {
+    0.00% {
+        background-image: url('../images/nike_replica/frames/frame_000_delay-0.033s.png');
+    }
+    0.48% {
+        background-image: url('../images/nike_replica/frames/frame_001_delay-0.034s.png');
+    }
+    0.95% {
+        background-image: url('../images/nike_replica/frames/frame_002_delay-0.033s.png');
+    }
+    1.43% {
+        background-image: url('../images/nike_replica/frames/frame_003_delay-0.033s.png');
+    }
+    1.90% {
+        background-image: url('../images/nike_replica/frames/frame_004_delay-0.034s.png');
+    }
+    2.38% {
+        background-image: url('../images/nike_replica/frames/frame_005_delay-0.033s.png');
+    }
+    2.86% {
+        background-image: url('../images/nike_replica/frames/frame_006_delay-0.033s.png');
+    }
+    3.33% {
+        background-image: url('../images/nike_replica/frames/frame_007_delay-0.034s.png');
+    }
+    3.81% {
+        background-image: url('../images/nike_replica/frames/frame_008_delay-0.033s.png');
+    }
+    4.29% {
+        background-image: url('../images/nike_replica/frames/frame_009_delay-0.033s.png');
+    }
+    4.76% {
+        background-image: url('../images/nike_replica/frames/frame_010_delay-0.034s.png');
+    }
+    5.24% {
+        background-image: url('../images/nike_replica/frames/frame_011_delay-0.033s.png');
+    }
+    5.71% {
+        background-image: url('../images/nike_replica/frames/frame_012_delay-0.033s.png');
+    }
+    6.19% {
+        background-image: url('../images/nike_replica/frames/frame_013_delay-0.034s.png');
+    }
+    6.67% {
+        background-image: url('../images/nike_replica/frames/frame_014_delay-0.033s.png');
+    }
+    7.14% {
+        background-image: url('../images/nike_replica/frames/frame_015_delay-0.033s.png');
+    }
+    7.62% {
+        background-image: url('../images/nike_replica/frames/frame_016_delay-0.034s.png');
+    }
+    8.10% {
+        background-image: url('../images/nike_replica/frames/frame_017_delay-0.033s.png');
+    }
+    8.57% {
+        background-image: url('../images/nike_replica/frames/frame_018_delay-0.033s.png');
+    }
+    9.05% {
+        background-image: url('../images/nike_replica/frames/frame_019_delay-0.034s.png');
+    }
+    9.52% {
+        background-image: url('../images/nike_replica/frames/frame_020_delay-0.033s.png');
+    }
+    10.00% {
+        background-image: url('../images/nike_replica/frames/frame_021_delay-0.033s.png');
+    }
+    10.48% {
+        background-image: url('../images/nike_replica/frames/frame_022_delay-0.034s.png');
+    }
+    10.95% {
+        background-image: url('../images/nike_replica/frames/frame_023_delay-0.033s.png');
+    }
+    11.43% {
+        background-image: url('../images/nike_replica/frames/frame_024_delay-0.033s.png');
+    }
+    11.90% {
+        background-image: url('../images/nike_replica/frames/frame_025_delay-0.034s.png');
+    }
+    12.38% {
+        background-image: url('../images/nike_replica/frames/frame_026_delay-0.033s.png');
+    }
+    12.86% {
+        background-image: url('../images/nike_replica/frames/frame_027_delay-0.033s.png');
+    }
+    13.33% {
+        background-image: url('../images/nike_replica/frames/frame_028_delay-0.034s.png');
+    }
+    13.81% {
+        background-image: url('../images/nike_replica/frames/frame_029_delay-0.033s.png');
+    }
+    14.29% {
+        background-image: url('../images/nike_replica/frames/frame_030_delay-0.033s.png');
+    }
+    14.76% {
+        background-image: url('../images/nike_replica/frames/frame_031_delay-0.034s.png');
+    }
+    15.24% {
+        background-image: url('../images/nike_replica/frames/frame_032_delay-0.033s.png');
+    }
+    15.71% {
+        background-image: url('../images/nike_replica/frames/frame_033_delay-0.033s.png');
+    }
+    16.19% {
+        background-image: url('../images/nike_replica/frames/frame_034_delay-0.034s.png');
+    }
+    16.67% {
+        background-image: url('../images/nike_replica/frames/frame_035_delay-0.033s.png');
+    }
+    17.14% {
+        background-image: url('../images/nike_replica/frames/frame_036_delay-0.033s.png');
+    }
+    17.62% {
+        background-image: url('../images/nike_replica/frames/frame_037_delay-0.034s.png');
+    }
+    18.10% {
+        background-image: url('../images/nike_replica/frames/frame_038_delay-0.033s.png');
+    }
+    18.57% {
+        background-image: url('../images/nike_replica/frames/frame_039_delay-0.033s.png');
+    }
+    19.05% {
+        background-image: url('../images/nike_replica/frames/frame_040_delay-0.034s.png');
+    }
+    19.52% {
+        background-image: url('../images/nike_replica/frames/frame_041_delay-0.033s.png');
+    }
+    20.00% {
+        background-image: url('../images/nike_replica/frames/frame_042_delay-0.033s.png');
+    }
+    20.48% {
+        background-image: url('../images/nike_replica/frames/frame_043_delay-0.034s.png');
+    }
+    20.95% {
+        background-image: url('../images/nike_replica/frames/frame_044_delay-0.033s.png');
+    }
+    21.43% {
+        background-image: url('../images/nike_replica/frames/frame_045_delay-0.033s.png');
+    }
+    21.90% {
+        background-image: url('../images/nike_replica/frames/frame_046_delay-0.034s.png');
+    }
+    22.38% {
+        background-image: url('../images/nike_replica/frames/frame_047_delay-0.033s.png');
+    }
+    22.86% {
+        background-image: url('../images/nike_replica/frames/frame_048_delay-0.033s.png');
+    }
+    23.33% {
+        background-image: url('../images/nike_replica/frames/frame_049_delay-0.034s.png');
+    }
+    23.81% {
+        background-image: url('../images/nike_replica/frames/frame_050_delay-0.033s.png');
+    }
+    24.29% {
+        background-image: url('../images/nike_replica/frames/frame_051_delay-0.033s.png');
+    }
+    24.76% {
+        background-image: url('../images/nike_replica/frames/frame_052_delay-0.034s.png');
+    }
+    25.24% {
+        background-image: url('../images/nike_replica/frames/frame_053_delay-0.033s.png');
+    }
+    25.71% {
+        background-image: url('../images/nike_replica/frames/frame_054_delay-0.033s.png');
+    }
+    26.19% {
+        background-image: url('../images/nike_replica/frames/frame_055_delay-0.034s.png');
+    }
+    26.67% {
+        background-image: url('../images/nike_replica/frames/frame_056_delay-0.033s.png');
+    }
+    27.14% {
+        background-image: url('../images/nike_replica/frames/frame_057_delay-0.033s.png');
+    }
+    27.62% {
+        background-image: url('../images/nike_replica/frames/frame_058_delay-0.034s.png');
+    }
+    28.10% {
+        background-image: url('../images/nike_replica/frames/frame_059_delay-0.033s.png');
+    }
+    28.57% {
+        background-image: url('../images/nike_replica/frames/frame_060_delay-0.033s.png');
+    }
+    29.05% {
+        background-image: url('../images/nike_replica/frames/frame_061_delay-0.034s.png');
+    }
+    29.52% {
+        background-image: url('../images/nike_replica/frames/frame_062_delay-0.033s.png');
+    }
+    30.00% {
+        background-image: url('../images/nike_replica/frames/frame_063_delay-0.033s.png');
+    }
+    30.48% {
+        background-image: url('../images/nike_replica/frames/frame_064_delay-0.034s.png');
+    }
+    30.95% {
+        background-image: url('../images/nike_replica/frames/frame_065_delay-0.033s.png');
+    }
+    31.43% {
+        background-image: url('../images/nike_replica/frames/frame_066_delay-0.033s.png');
+    }
+    31.90% {
+        background-image: url('../images/nike_replica/frames/frame_067_delay-0.034s.png');
+    }
+    32.38% {
+        background-image: url('../images/nike_replica/frames/frame_068_delay-0.033s.png');
+    }
+    32.86% {
+        background-image: url('../images/nike_replica/frames/frame_069_delay-0.033s.png');
+    }
+    33.33% {
+        background-image: url('../images/nike_replica/frames/frame_070_delay-0.034s.png');
+    }
+    33.81% {
+        background-image: url('../images/nike_replica/frames/frame_071_delay-0.033s.png');
+    }
+    34.29% {
+        background-image: url('../images/nike_replica/frames/frame_072_delay-0.033s.png');
+    }
+    34.76% {
+        background-image: url('../images/nike_replica/frames/frame_073_delay-0.034s.png');
+    }
+    35.24% {
+        background-image: url('../images/nike_replica/frames/frame_074_delay-0.033s.png');
+    }
+    35.71% {
+        background-image: url('../images/nike_replica/frames/frame_075_delay-0.033s.png');
+    }
+    36.19% {
+        background-image: url('../images/nike_replica/frames/frame_076_delay-0.034s.png');
+    }
+    36.67% {
+        background-image: url('../images/nike_replica/frames/frame_077_delay-0.033s.png');
+    }
+    37.14% {
+        background-image: url('../images/nike_replica/frames/frame_078_delay-0.033s.png');
+    }
+    37.62% {
+        background-image: url('../images/nike_replica/frames/frame_079_delay-0.034s.png');
+    }
+    38.10% {
+        background-image: url('../images/nike_replica/frames/frame_080_delay-0.033s.png');
+    }
+    38.57% {
+        background-image: url('../images/nike_replica/frames/frame_081_delay-0.033s.png');
+    }
+    39.05% {
+        background-image: url('../images/nike_replica/frames/frame_082_delay-0.034s.png');
+    }
+    39.52% {
+        background-image: url('../images/nike_replica/frames/frame_083_delay-0.033s.png');
+    }
+    40.00% {
+        background-image: url('../images/nike_replica/frames/frame_084_delay-0.033s.png');
+    }
+    40.48% {
+        background-image: url('../images/nike_replica/frames/frame_085_delay-0.034s.png');
+    }
+    40.95% {
+        background-image: url('../images/nike_replica/frames/frame_086_delay-0.033s.png');
+    }
+    41.43% {
+        background-image: url('../images/nike_replica/frames/frame_087_delay-0.033s.png');
+    }
+    41.90% {
+        background-image: url('../images/nike_replica/frames/frame_088_delay-0.034s.png');
+    }
+    42.38% {
+        background-image: url('../images/nike_replica/frames/frame_089_delay-0.033s.png');
+    }
+    42.86% {
+        background-image: url('../images/nike_replica/frames/frame_090_delay-0.033s.png');
+    }
+    43.33% {
+        background-image: url('../images/nike_replica/frames/frame_091_delay-0.034s.png');
+    }
+    43.81% {
+        background-image: url('../images/nike_replica/frames/frame_092_delay-0.033s.png');
+    }
+    44.29% {
+        background-image: url('../images/nike_replica/frames/frame_093_delay-0.033s.png');
+    }
+    44.76% {
+        background-image: url('../images/nike_replica/frames/frame_094_delay-0.034s.png');
+    }
+    45.24% {
+        background-image: url('../images/nike_replica/frames/frame_095_delay-0.033s.png');
+    }
+    45.71% {
+        background-image: url('../images/nike_replica/frames/frame_096_delay-0.033s.png');
+    }
+    46.19% {
+        background-image: url('../images/nike_replica/frames/frame_097_delay-0.034s.png');
+    }
+    46.67% {
+        background-image: url('../images/nike_replica/frames/frame_098_delay-0.033s.png');
+    }
+    47.14% {
+        background-image: url('../images/nike_replica/frames/frame_099_delay-0.033s.png');
+    }
+    47.62% {
+        background-image: url('../images/nike_replica/frames/frame_100_delay-0.034s.png');
+    }
+    48.10% {
+        background-image: url('../images/nike_replica/frames/frame_101_delay-0.033s.png');
+    }
+    48.57% {
+        background-image: url('../images/nike_replica/frames/frame_102_delay-0.033s.png');
+    }
+    49.05% {
+        background-image: url('../images/nike_replica/frames/frame_103_delay-0.034s.png');
+    }
+    49.52% {
+        background-image: url('../images/nike_replica/frames/frame_104_delay-0.033s.png');
+    }
+    50.00% {
+        background-image: url('../images/nike_replica/frames/frame_105_delay-0.033s.png');
+    }
+    50.48% {
+        background-image: url('../images/nike_replica/frames/frame_106_delay-0.034s.png');
+    }
+    50.95% {
+        background-image: url('../images/nike_replica/frames/frame_107_delay-0.033s.png');
+    }
+    51.43% {
+        background-image: url('../images/nike_replica/frames/frame_108_delay-0.033s.png');
+    }
+    51.90% {
+        background-image: url('../images/nike_replica/frames/frame_109_delay-0.034s.png');
+    }
+    52.38% {
+        background-image: url('../images/nike_replica/frames/frame_110_delay-0.033s.png');
+    }
+    52.86% {
+        background-image: url('../images/nike_replica/frames/frame_111_delay-0.033s.png');
+    }
+    53.33% {
+        background-image: url('../images/nike_replica/frames/frame_112_delay-0.034s.png');
+    }
+    53.81% {
+        background-image: url('../images/nike_replica/frames/frame_113_delay-0.033s.png');
+    }
+    54.29% {
+        background-image: url('../images/nike_replica/frames/frame_114_delay-0.033s.png');
+    }
+    54.76% {
+        background-image: url('../images/nike_replica/frames/frame_115_delay-0.034s.png');
+    }
+    55.24% {
+        background-image: url('../images/nike_replica/frames/frame_116_delay-0.033s.png');
+    }
+    55.71% {
+        background-image: url('../images/nike_replica/frames/frame_117_delay-0.033s.png');
+    }
+    56.19% {
+        background-image: url('../images/nike_replica/frames/frame_118_delay-0.034s.png');
+    }
+    56.67% {
+        background-image: url('../images/nike_replica/frames/frame_119_delay-0.033s.png');
+    }
+    57.14% {
+        background-image: url('../images/nike_replica/frames/frame_120_delay-0.033s.png');
+    }
+    57.62% {
+        background-image: url('../images/nike_replica/frames/frame_121_delay-0.034s.png');
+    }
+    58.10% {
+        background-image: url('../images/nike_replica/frames/frame_122_delay-0.033s.png');
+    }
+    58.57% {
+        background-image: url('../images/nike_replica/frames/frame_123_delay-0.033s.png');
+    }
+    59.05% {
+        background-image: url('../images/nike_replica/frames/frame_124_delay-0.034s.png');
+    }
+    59.52% {
+        background-image: url('../images/nike_replica/frames/frame_125_delay-0.033s.png');
+    }
+    60.00% {
+        background-image: url('../images/nike_replica/frames/frame_126_delay-0.033s.png');
+    }
+    60.48% {
+        background-image: url('../images/nike_replica/frames/frame_127_delay-0.034s.png');
+    }
+    60.95% {
+        background-image: url('../images/nike_replica/frames/frame_128_delay-0.033s.png');
+    }
+    61.43% {
+        background-image: url('../images/nike_replica/frames/frame_129_delay-0.033s.png');
+    }
+    61.90% {
+        background-image: url('../images/nike_replica/frames/frame_130_delay-0.034s.png');
+    }
+    62.38% {
+        background-image: url('../images/nike_replica/frames/frame_131_delay-0.033s.png');
+    }
+    62.86% {
+        background-image: url('../images/nike_replica/frames/frame_132_delay-0.033s.png');
+    }
+    63.33% {
+        background-image: url('../images/nike_replica/frames/frame_133_delay-0.034s.png');
+    }
+    63.81% {
+        background-image: url('../images/nike_replica/frames/frame_134_delay-0.033s.png');
+    }
+    64.29% {
+        background-image: url('../images/nike_replica/frames/frame_135_delay-0.033s.png');
+    }
+    64.76% {
+        background-image: url('../images/nike_replica/frames/frame_136_delay-0.034s.png');
+    }
+    65.24% {
+        background-image: url('../images/nike_replica/frames/frame_137_delay-0.033s.png');
+    }
+    65.71% {
+        background-image: url('../images/nike_replica/frames/frame_138_delay-0.033s.png');
+    }
+    66.19% {
+        background-image: url('../images/nike_replica/frames/frame_139_delay-0.034s.png');
+    }
+    66.67% {
+        background-image: url('../images/nike_replica/frames/frame_140_delay-0.033s.png');
+    }
+    67.14% {
+        background-image: url('../images/nike_replica/frames/frame_141_delay-0.033s.png');
+    }
+    67.62% {
+        background-image: url('../images/nike_replica/frames/frame_142_delay-0.034s.png');
+    }
+    68.10% {
+        background-image: url('../images/nike_replica/frames/frame_143_delay-0.033s.png');
+    }
+    68.57% {
+        background-image: url('../images/nike_replica/frames/frame_144_delay-0.033s.png');
+    }
+    69.05% {
+        background-image: url('../images/nike_replica/frames/frame_145_delay-0.034s.png');
+    }
+    69.52% {
+        background-image: url('../images/nike_replica/frames/frame_146_delay-0.033s.png');
+    }
+    70.00% {
+        background-image: url('../images/nike_replica/frames/frame_147_delay-0.033s.png');
+    }
+    70.48% {
+        background-image: url('../images/nike_replica/frames/frame_148_delay-0.034s.png');
+    }
+    70.95% {
+        background-image: url('../images/nike_replica/frames/frame_149_delay-0.033s.png');
+    }
+    71.43% {
+        background-image: url('../images/nike_replica/frames/frame_150_delay-0.033s.png');
+    }
+    71.90% {
+        background-image: url('../images/nike_replica/frames/frame_151_delay-0.034s.png');
+    }
+    72.38% {
+        background-image: url('../images/nike_replica/frames/frame_152_delay-0.033s.png');
+    }
+    72.86% {
+        background-image: url('../images/nike_replica/frames/frame_153_delay-0.033s.png');
+    }
+    73.33% {
+        background-image: url('../images/nike_replica/frames/frame_154_delay-0.034s.png');
+    }
+    73.81% {
+        background-image: url('../images/nike_replica/frames/frame_155_delay-0.033s.png');
+    }
+    74.29% {
+        background-image: url('../images/nike_replica/frames/frame_156_delay-0.033s.png');
+    }
+    74.76% {
+        background-image: url('../images/nike_replica/frames/frame_157_delay-0.034s.png');
+    }
+    75.24% {
+        background-image: url('../images/nike_replica/frames/frame_158_delay-0.033s.png');
+    }
+    75.71% {
+        background-image: url('../images/nike_replica/frames/frame_159_delay-0.033s.png');
+    }
+    76.19% {
+        background-image: url('../images/nike_replica/frames/frame_160_delay-0.034s.png');
+    }
+    76.67% {
+        background-image: url('../images/nike_replica/frames/frame_161_delay-0.033s.png');
+    }
+    77.14% {
+        background-image: url('../images/nike_replica/frames/frame_162_delay-0.033s.png');
+    }
+    77.62% {
+        background-image: url('../images/nike_replica/frames/frame_163_delay-0.034s.png');
+    }
+    78.10% {
+        background-image: url('../images/nike_replica/frames/frame_164_delay-0.033s.png');
+    }
+    78.57% {
+        background-image: url('../images/nike_replica/frames/frame_165_delay-0.033s.png');
+    }
+    79.05% {
+        background-image: url('../images/nike_replica/frames/frame_166_delay-0.034s.png');
+    }
+    79.52% {
+        background-image: url('../images/nike_replica/frames/frame_167_delay-0.033s.png');
+    }
+    80.00% {
+        background-image: url('../images/nike_replica/frames/frame_168_delay-0.033s.png');
+    }
+    80.48% {
+        background-image: url('../images/nike_replica/frames/frame_169_delay-0.034s.png');
+    }
+    80.95% {
+        background-image: url('../images/nike_replica/frames/frame_170_delay-0.033s.png');
+    }
+    81.43% {
+        background-image: url('../images/nike_replica/frames/frame_171_delay-0.033s.png');
+    }
+    81.90% {
+        background-image: url('../images/nike_replica/frames/frame_172_delay-0.034s.png');
+    }
+    82.38% {
+        background-image: url('../images/nike_replica/frames/frame_173_delay-0.033s.png');
+    }
+    82.86% {
+        background-image: url('../images/nike_replica/frames/frame_174_delay-0.033s.png');
+    }
+    83.33% {
+        background-image: url('../images/nike_replica/frames/frame_175_delay-0.034s.png');
+    }
+    83.81% {
+        background-image: url('../images/nike_replica/frames/frame_176_delay-0.033s.png');
+    }
+    84.29% {
+        background-image: url('../images/nike_replica/frames/frame_177_delay-0.033s.png');
+    }
+    84.76% {
+        background-image: url('../images/nike_replica/frames/frame_178_delay-0.034s.png');
+    }
+    85.24% {
+        background-image: url('../images/nike_replica/frames/frame_179_delay-0.033s.png');
+    }
+    85.71% {
+        background-image: url('../images/nike_replica/frames/frame_180_delay-0.033s.png');
+    }
+    86.19% {
+        background-image: url('../images/nike_replica/frames/frame_181_delay-0.034s.png');
+    }
+    86.67% {
+        background-image: url('../images/nike_replica/frames/frame_182_delay-0.033s.png');
+    }
+    87.14% {
+        background-image: url('../images/nike_replica/frames/frame_183_delay-0.033s.png');
+    }
+    87.62% {
+        background-image: url('../images/nike_replica/frames/frame_184_delay-0.034s.png');
+    }
+    88.10% {
+        background-image: url('../images/nike_replica/frames/frame_185_delay-0.033s.png');
+    }
+    88.57% {
+        background-image: url('../images/nike_replica/frames/frame_186_delay-0.033s.png');
+    }
+    89.05% {
+        background-image: url('../images/nike_replica/frames/frame_187_delay-0.034s.png');
+    }
+    89.52% {
+        background-image: url('../images/nike_replica/frames/frame_188_delay-0.033s.png');
+    }
+    90.00% {
+        background-image: url('../images/nike_replica/frames/frame_189_delay-0.033s.png');
+    }
+    90.48% {
+        background-image: url('../images/nike_replica/frames/frame_190_delay-0.034s.png');
+    }
+    90.95% {
+        background-image: url('../images/nike_replica/frames/frame_191_delay-0.033s.png');
+    }
+    91.43% {
+        background-image: url('../images/nike_replica/frames/frame_192_delay-0.033s.png');
+    }
+    91.90% {
+        background-image: url('../images/nike_replica/frames/frame_193_delay-0.034s.png');
+    }
+    92.38% {
+        background-image: url('../images/nike_replica/frames/frame_194_delay-0.033s.png');
+    }
+    92.86% {
+        background-image: url('../images/nike_replica/frames/frame_195_delay-0.033s.png');
+    }
+    93.33% {
+        background-image: url('../images/nike_replica/frames/frame_196_delay-0.034s.png');
+    }
+    93.81% {
+        background-image: url('../images/nike_replica/frames/frame_197_delay-0.033s.png');
+    }
+    94.29% {
+        background-image: url('../images/nike_replica/frames/frame_198_delay-0.033s.png');
+    }
+    94.76% {
+        background-image: url('../images/nike_replica/frames/frame_199_delay-0.034s.png');
+    }
+    95.24% {
+        background-image: url('../images/nike_replica/frames/frame_200_delay-0.033s.png');
+    }
+    95.71% {
+        background-image: url('../images/nike_replica/frames/frame_201_delay-0.033s.png');
+    }
+    96.19% {
+        background-image: url('../images/nike_replica/frames/frame_202_delay-0.034s.png');
+    }
+    96.67% {
+        background-image: url('../images/nike_replica/frames/frame_203_delay-0.033s.png');
+    }
+    97.14% {
+        background-image: url('../images/nike_replica/frames/frame_204_delay-0.033s.png');
+    }
+    97.62% {
+        background-image: url('../images/nike_replica/frames/frame_205_delay-0.034s.png');
+    }
+    98.10% {
+        background-image: url('../images/nike_replica/frames/frame_206_delay-0.033s.png');
+    }
+    98.57% {
+        background-image: url('../images/nike_replica/frames/frame_207_delay-0.033s.png');
+    }
+    99.05% {
+        background-image: url('../images/nike_replica/frames/frame_208_delay-0.034s.png');
+    }
+    99.52% {
+        background-image: url('../images/nike_replica/frames/frame_209_delay-0.033s.png');
+    }
+}

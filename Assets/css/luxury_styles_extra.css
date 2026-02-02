@@ -1,0 +1,14 @@
+/* Luxury Furniture Specific Styles */
+
+.luxury-furniture-section .marquee-text {
+    color: #8B0000;
+    /* Dark Red */
+    opacity: 0.8;
+    /* Increased opacity to make the color visible against the background */
+    font-weight: bold;
+}
+
+.luxury-furniture-section .marquee-container {
+    opacity: 1;
+    /* Override the default 0.1 opacity so the red is meaningful */
+}
